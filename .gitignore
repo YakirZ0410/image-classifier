@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & models
+data/
+models/
+
+# OS
+.DS_Store
+Thumbs.db
